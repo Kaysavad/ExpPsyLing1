@@ -1,0 +1,147 @@
+======================
+== Start JupyterLab ==
+======================
+
+[I 2026-11-25 11:20:07.603 ServerApp] Extension package jupyter_ai_acp_client took 0.5058s to import
+[I 2026-11-25 11:20:08.656 ServerApp] Extension package jupyter_server_mcp took 1.0234s to import
+[I 2026-11-25 11:20:08.689 ServerApp] jupyter_ai_acp_client | extension was successfully linked.
+[I 2026-11-25 11:20:08.693 ServerApp] jupyter_ai_chat_commands | extension was successfully linked.
+[I 2026-11-25 11:20:08.696 ServerApp] jupyter_ai_persona_manager | extension was successfully linked.
+[I 2026-11-25 11:20:08.698 ServerApp] jupyter_ai_router | extension was successfully linked.
+[I 2026-11-25 11:20:08.699 ServerApp] jupyter_ai_tools | extension was successfully linked.
+[I 2026-11-25 11:20:08.701 ServerApp] jupyter_live_content | extension was successfully linked.
+[I 2026-11-25 11:20:08.701 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2026-11-25 11:20:08.704 ServerApp] jupyter_server_mcp | extension was successfully linked.
+[I 2026-11-25 11:20:08.707 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[W 2026-11-25 11:20:08.708 LabApp] 'token' has moved from NotebookApp to ServerApp. This config will be passed to ServerApp. Be sure to update your config before our next release.
+[W 2026-11-25 11:20:08.710 ServerApp] ServerApp.token config is deprecated in 2.0. Use IdentityProvider.token.
+[I 2026-11-25 11:20:08.710 ServerApp] jupyterlab | extension was successfully linked.
+[I 2026-11-25 11:20:08.710 ServerApp] jupyterlab_chat | extension was successfully linked.
+[I 2026-11-25 11:20:08.711 ServerApp] jupyterlab_code_formatter | extension was successfully linked.
+[I 2026-11-25 11:20:08.711 ServerApp] jupyterlab_commands_toolkit | extension was successfully linked.
+[I 2026-11-25 11:20:08.711 ServerApp] jupyterlab_git | extension was successfully linked.
+[I 2026-11-25 11:20:08.711 ServerApp] nbdime | extension was successfully linked.
+[I 2026-11-25 11:20:08.713 ServerApp] Writing Jupyter server cookie secret to /home/ucloud/.local/share/jupyter/runtime/jupyter_cookie_secret
+[I 2026-11-25 11:20:08.762 ServerApp] notebook_shim | extension was successfully linked.
+[W 2026-11-25 11:20:08.777 ServerApp] All authentication is disabled.  Anyone who can connect to this server will be able to run code.
+[I 2026-11-25 11:20:08.778 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2026-11-25 11:20:08.779 JaiAcpClientExtension] Registered ACP event schema and listener with EventLogger.
+[I 2026-11-25 11:20:08.779 ServerApp] jupyter_ai_acp_client | extension was successfully loaded.
+[I 2026-11-25 11:20:08.779 ServerApp] jupyter_ai_chat_commands | extension was successfully loaded.
+[I 2026-11-25 11:20:08.781 PersonaManagerExtension] Registered jupyter_ai_persona_manager server extension
+[I 2026-11-25 11:20:08.781 PersonaManagerExtension] Initialized Persona Manager server extension in 2 ms.
+[I 2026-11-25 11:20:08.782 ServerApp] jupyter_ai_persona_manager | extension was successfully loaded.
+[I 2026-11-25 11:20:08.782 RouterExtension] Initialized RouterExtension in 0.00s
+[I 2026-11-25 11:20:08.782 ServerApp] jupyter_ai_router | extension was successfully loaded.
+[I 2026-11-25 11:20:08.783 ServerApp] ✅ jupyter_ai_tools extension loaded.
+[I 2026-11-25 11:20:08.783 ServerApp] jupyter_ai_tools | extension was successfully loaded.
+[I 2026-11-25 11:20:08.783 ServerApp] Registered jupyter_live_content server extension
+[I 2026-11-25 11:20:08.784 ServerApp] jupyter_live_content | extension was successfully loaded.
+[I 2026-11-25 11:20:08.787 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2026-11-25 11:20:08.788 ServerApp] jupyter_server_mcp | extension was successfully loaded.
+[I 2026-11-25 11:20:08.789 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2026-11-25 11:20:08.794 LabApp] JupyterLab extension loaded from /opt/conda/lib/python3.14/site-packages/jupyterlab
+[I 2026-11-25 11:20:08.794 LabApp] JupyterLab application directory is /opt/conda/share/jupyter/lab
+[I 2026-11-25 11:20:08.795 LabApp] Extension Manager is 'pypi'.
+[I 2026-11-25 11:20:08.848 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2026-11-25 11:20:08.850 ServerApp] Registered jupyterlab_chat server extension (RTC provider: none)
+[I 2026-11-25 11:20:08.851 ServerApp] jupyterlab_chat | extension was successfully loaded.
+[I 2026-11-25 11:20:08.851 ServerApp] Registered jupyterlab_code_formatter server extension
+[I 2026-11-25 11:20:08.852 ServerApp] jupyterlab_code_formatter | extension was successfully loaded.
+[I 2026-11-25 11:20:08.854 ServerApp] jupyterlab_commands_toolkit extension loaded with bidirectional event communication.
+[I 2026-11-25 11:20:08.854 ServerApp] jupyterlab_commands_toolkit | extension was successfully loaded.
+[I 2026-11-25 11:20:08.864 ServerApp] jupyterlab_git | extension was successfully loaded.
+[I 2026-11-25 11:20:08.918 ServerApp] nbdime | extension was successfully loaded.
+[I 2026-11-25 11:20:08.920 ServerApp] Serving notebooks from local directory: /work
+[I 2026-11-25 11:20:08.920 ServerApp] Jupyter Server 2.21.1 is running at:
+[I 2026-11-25 11:20:08.920 ServerApp] http://0.0.0.0:8888/lab
+[I 2026-11-25 11:20:08.920 ServerApp]     http://127.0.0.1:8888/lab
+[I 2026-11-25 11:20:08.920 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[I 2026-11-25 11:20:08.941 RouterExtension] Registered new chat initialization callback
+[I 2026-11-25 11:20:08.941 PersonaManagerExtension] Waiting for the router to be ready
+[I 2026-11-25 11:20:08.942 PersonaManagerExtension] Router is ready, continuing with persona manager integration
+[I 2026-11-25 11:20:08.943 PersonaManagerExtension] Found jupyter-ai-router, registering persona manager callbacks
+[I 2026-11-25 11:20:08.943 RouterExtension] Registered new chat initialization callback
+[I 2026-11-25 11:20:08.943 RouterExtension] Registered chat stop callback
+[I 2026-11-25 11:20:08.943 RouterExtension] Subscribed to ChatManager lifecycle events
+[I 2026-11-25 11:20:08.946 MCPExtensionApp] Starting MCP server 'Jupyter MCP Server' on port 3001
+[I 2026-11-25 11:20:08.963 MCPExtensionApp] Initialized MCP server 'Jupyter MCP Server' on localhost:3001
+[I 2026-11-25 11:20:08.988 MCPExtensionApp] Registering tool: list_all_commands
+[I 2026-11-25 11:20:08.992 MCPExtensionApp] Registering tool: execute_command
+[I 2026-11-25 11:20:08.994 MCPExtensionApp] Registering tool: read_notebook
+[I 2026-11-25 11:20:08.998 MCPExtensionApp] Registering tool: read_notebook_cells
+[I 2026-11-25 11:20:09.001 MCPExtensionApp] Registering tool: read_cell
+[I 2026-11-25 11:20:09.003 MCPExtensionApp] Registering tool: add_cell
+[I 2026-11-25 11:20:09.006 MCPExtensionApp] Registering tool: insert_cell
+[I 2026-11-25 11:20:09.008 MCPExtensionApp] Registering tool: delete_cell
+[I 2026-11-25 11:20:09.010 MCPExtensionApp] Registering tool: edit_cell
+[I 2026-11-25 11:20:09.012 MCPExtensionApp] Registering tool: select_cell
+[I 2026-11-25 11:20:09.028 MCPExtensionApp] Registering tool: get_cell_id_from_index
+[I 2026-11-25 11:20:09.031 MCPExtensionApp] Registering tool: get_active_notebook
+[I 2026-11-25 11:20:09.035 MCPExtensionApp] Registering tool: get_active_cell_id
+[I 2026-11-25 11:20:09.038 MCPExtensionApp] Registering tool: create_notebook
+[I 2026-11-25 11:20:09.041 MCPExtensionApp] Registering tool: open_file
+[I 2026-11-25 11:20:09.043 MCPExtensionApp] Registering tool: run_cell
+[I 2026-11-25 11:20:09.045 MCPExtensionApp] Registering tool: run_all_cells
+[I 2026-11-25 11:20:09.048 MCPExtensionApp] Registered tools: ['list_all_commands', 'execute_command', 'read_notebook', 'read_notebook_cells', 'read_cell', 'add_cell', 'insert_cell', 'delete_cell', 'edit_cell', 'select_cell', 'get_cell_id_from_index', 'get_active_notebook', 'get_active_cell_id', 'create_notebook', 'open_file', 'run_cell', 'run_all_cells']
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.11                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      Jupyter MCP Server, 3.4.11                  │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                          🎉 Update available: 4.2.6                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[I 2026-11-25 11:20:09.138 MCPExtensionApp] Starting MCP server 'Jupyter MCP Server' with transport 'http' on http://localhost:3001/mcp
+INFO:     Started server process [16]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://localhost:3001 (Press CTRL+C to quit)
+[I 2026-11-25 11:20:09.178 MCPExtensionApp] ✅ MCP server started on port 3001
+[I 2026-11-25 11:20:09.178 MCPExtensionApp] Total registered tools: 17
+[I 2026-11-25 11:20:09.179 MCPExtensionApp] Wrote MCP runtime info file: /home/ucloud/.local/share/jupyter/runtime/jpserver-mcp-16.json
+[I 2026-11-25 11:20:10.467 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+[I 2026-11-25 11:20:10.642 ServerApp] 302 GET / (@10.36.4.67) 0.82ms
+[I 2026-11-25 11:20:15.187 LabApp] Build is up to date
+[I 2026-11-25 11:20:23.319 ServerApp] Creating new notebook in 
+[I 2026-11-25 11:20:23.398 ServerApp] Writing notebook-signing key to /home/ucloud/.local/share/jupyter/notebook_secret
+[I 2026-11-25 11:20:23.889 ServerApp] Kernel started: b7097b01-1ee4-46dc-8e4a-64f2a562f945
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-11-25 11:20:24.704 ServerApp] Adapting from protocol version 5.3 (kernel b7097b01-1ee4-46dc-8e4a-64f2a562f945) to 5.4 (client).
+[I 2026-11-25 11:20:24.705 ServerApp] Connecting to kernel b7097b01-1ee4-46dc-8e4a-64f2a562f945.
+[W 2026-11-25 11:20:24.707 ServerApp] The websocket_ping_timeout (90000) cannot be longer than the websocket_ping_interval (30000).
+    Setting websocket_ping_timeout=30000
+[I 2026-11-25 11:20:45.224 ServerApp] Uploading file to /coding_practice_2.ipynb
+[W 2026-11-25 11:20:45.336 ServerApp] Notebook coding_practice_2.ipynb is not trusted
+[I 2026-11-25 11:20:45.792 ServerApp] Kernel started: 6c61b086-8135-46bf-a14d-3c12a3083fbc
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-11-25 11:20:46.470 ServerApp] Adapting from protocol version 5.3 (kernel 6c61b086-8135-46bf-a14d-3c12a3083fbc) to 5.4 (client).
+[I 2026-11-25 11:20:46.471 ServerApp] Connecting to kernel 6c61b086-8135-46bf-a14d-3c12a3083fbc.
+[I 2026-11-25 11:22:23.885 ServerApp] Saving file at /Untitled.ipynb
+[I 2026-11-25 11:22:45.614 ServerApp] Saving file at /coding_practice_2.ipynb
+[W 2026-11-25 11:22:45.614 ServerApp] Notebook coding_practice_2.ipynb is not trusted
+[I 2026-11-25 11:26:45.835 ServerApp] Saving file at /coding_practice_2.ipynb
+[W 2026-11-25 11:26:45.844 ServerApp] Notebook coding_practice_2.ipynb is not trusted
+[I 2026-11-25 11:36:46.139 ServerApp] Saving file at /coding_practice_2.ipynb
+[W 2026-11-25 11:36:46.140 ServerApp] Notebook coding_practice_2.ipynb is not trusted
+[I 2026-11-25 11:52:46.856 ServerApp] Saving file at /coding_practice_2.ipynb
+[W 2026-11-25 11:52:46.860 ServerApp] Notebook coding_practice_2.ipynb is not trusted
+[I 2026-11-25 11:54:47.590 ServerApp] Saving file at /coding_practice_2.ipynb
+[W 2026-11-25 11:54:47.591 ServerApp] Notebook coding_practice_2.ipynb is not trusted
+[I 2026-11-25 12:00:34.846 ServerApp] Starting buffering for 6c61b086-8135-46bf-a14d-3c12a3083fbc:fafe17b5-271c-48df-9aae-66d1447f4be4
+[I 2026-11-25 12:00:34.850 ServerApp] Starting buffering for b7097b01-1ee4-46dc-8e4a-64f2a562f945:1322e6d2-4794-411a-8e9a-12caa76fd1d5

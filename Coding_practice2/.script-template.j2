@@ -1,0 +1,65 @@
+# Update permissions of /etc/ucloud and start SSH server
+if [[ -n "${UCLOUD_PUBLIC_SSH:-}" ]]; then
+  sudo chmod 555 /etc/ucloud
+  sudo /etc/init.d/ssh start
+fi
+
+{% set ENVSM = "base" %}
+
+{% if extraArgs is defined and extraArgs|trim %}
+{% set extraArgs = extraArgs|trim %}
+EXTRA_ARGS=( {{ extraArgs }} )
+{% else %}
+EXTRA_ARGS=()
+{% endif %}
+
+{# ------------------ Set UCloud inference variables ------------------ #}
+if [ -n "$UCLOUD_INFERENCE_SERVER_BASE_0" ] && [ -n "$UCLOUD_INFERENCE_SERVER_TOKEN_0" ]; then
+  export "OPENAI_API_BASE_URL=$UCLOUD_INFERENCE_SERVER_BASE_0"
+  export "OPENAI_API_KEY=$UCLOUD_INFERENCE_SERVER_TOKEN_0"
+  echo "export OPENAI_API_BASE_URL=$UCLOUD_INFERENCE_SERVER_BASE_0" >> "/home/$USER/.bashrc"
+  echo "export OPENAI_API_KEY=$UCLOUD_INFERENCE_SERVER_TOKEN_0" >> "/home/$USER/.bashrc"
+fi
+
+{% if initScript is defined and initScript|trim %}
+{% set deps = initScript | trim %}
+{% set dl = deps | lower %}
+
+{% set is_txt  = dl[-4:] == '.txt' %}
+{% set is_yml  = dl[-4:] == '.yml' %}
+{% set is_yaml = dl[-5:] == '.yaml' %}
+{% set is_sh   = dl[-3:] == '.sh' %}
+
+echo -e "===================="
+echo -e "== Initialization =="
+echo -e "====================\n"
+
+{% if is_txt %}
+mamba install -y -n "${ENVSM:-base}" --file {{ deps }}
+{% elif is_yml or is_yaml %}
+mamba env update -n "${ENVSM:-base}" --file {{ deps }}
+{% elif is_sh %}
+{% if batchScript %}
+bash {{ deps }}
+{% else %}
+bash {{ deps }} ${EXTRA_ARGS[@]}
+{% endif %}
+{% else %}
+printf "File format not correct. Additional dependencies must be specified in a *.txt, *.yml/yaml or *.sh file.\n"
+{% endif %}
+{% endif %}
+
+{% if batchScript %}
+echo -e "=============================="
+echo -e "== Run script in batch mode =="
+echo -e "==============================\n"
+
+bash {{ batchScript }} ${EXTRA_ARGS[*]}
+exit 0
+{% endif %}
+
+echo -e "======================"
+echo -e "== Start JupyterLab =="
+echo -e "======================\n"
+
+jupyter lab --NotebookApp.token='' --port=8888

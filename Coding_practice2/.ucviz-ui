@@ -1,0 +1,9 @@
+{"action":0}
+{"id":"cpu","type":6,"location":{"window":0,"tab":"CPU utilization","icon":2}}
+{"channel":"utilization-data","series":[{"name":"CPU","column":1}],"xAxis":{"unit":6,"minimum":null,"maximum":null},"yAxis":{"unit":3,"minimum":0,"maximum":100},"yAxisColumn":0}
+{"action":0}
+{"id":"memory","type":6,"location":{"window":0,"tab":"Memory","icon":4}}
+{"channel":"utilization-data","series":[{"name":"Memory","column":2}],"xAxis":{"unit":6,"minimum":null,"maximum":null},"yAxis":{"unit":4,"minimum":0,"maximum":2999996416},"yAxisColumn":0}
+{"action":0}
+{"id":"network","type":6,"location":{"window":0,"tab":"Network","icon":5}}
+{"channel":"utilization-data","series":[{"name":"eth0 receive","column":3},{"name":"eth0 transmit","column":4}],"xAxis":{"unit":6,"minimum":null,"maximum":null},"yAxis":{"unit":5,"minimum":null,"maximum":null},"yAxisColumn":0}

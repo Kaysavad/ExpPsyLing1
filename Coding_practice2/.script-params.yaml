@@ -1,0 +1,18 @@
+ucCacheInitScript: false
+ucMetricSampleRate: 0ms
+ucloud:
+    application:
+        name: jupyter-all-spark
+        version: 4.6.6
+    jobId: "12478834"
+    machine:
+        category: cpu-amd-zen5
+        cpu: 1
+        cpuModel: AMD EPYC 9535
+        gpu: 0
+        gpuModel: ""
+        memoryInGigs: 3
+        memoryModel: DDR5-6000
+        name: cpu-amd-zen5-1-vcpu
+    nodes: 1
+    rank: 0
